@@ -35,15 +35,15 @@ Azure Data Factory | Azure Databricks | ADLS Gen2 | Delta Lake | Unity Catalog |
 - Structured Streaming with checkpoints and watermarks, live Gold mart with 5-minute windows
 - Secrets in Key Vault, no credentials in code
 
-## Build checklist
--  Azure setup: resource group, ADLS Gen2 bronze/silver/gold, Key Vault, Databricks, ADF, budget alert
-   -  Bronze API ingestion with metadata config and watermark
-   -   Bronze blob ingestion for CSV/JSON/XML/PDF
-   -    Silver transformation with DQ checks and MERGE
-   -   Gold dimensions, facts and marts
-   -   Event Hub streaming to Bronze, Silver and live Gold mart
-   -   Power BI report and screenshots
-   -  Architecture diagram and interview notes
+Build checklist
+- [x] Azure setup: resource group, ADLS Gen2 bronze/silver/gold, Key Vault, Databricks, ADF, budget alert
+- [ ] Bronze API ingestion with metadata config and watermark
+- [ ] Bronze blob ingestion for CSV/JSON/XML/PDF
+- [ ] Silver transformation with DQ checks and MERGE
+- [ ] Gold dimensions, facts and marts
+- [ ] Event Hub streaming to Bronze, Silver and live Gold mart
+- [ ] Power BI report and screenshots
+- [ ] Architecture diagram and interview notes
 
 ## Power BI report
 Revenue by state/city/station, charging sessions, energy kWh, charger uptime, payment status and live charging progress.
